@@ -22,10 +22,11 @@ It features **OpenMP multi-threading** for high-performance physics calculations
 ```bash
 gcc main.c -o water -fopenmp -lraylib -lGL -lm -lpthread -ldl -lrt -lX11
 ./water
+```
 ###  Windows (MinGW)
 ```bash
 gcc main.c -o water.exe -fopenmp -lraylib -lopengl32 -lgdi32 -lwinmm water.exe
-
+```
 ### Controls
 Mouse Drag: Disturb the fluid surface manually.
 
