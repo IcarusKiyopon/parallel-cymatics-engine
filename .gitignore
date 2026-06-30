@@ -1,0 +1,9 @@
+# Ignore compiled binaries
+water
+water.exe
+*.o
+*.out
+
+# Ignore OS specific files
+.DS_Store
+Thumbs.db
